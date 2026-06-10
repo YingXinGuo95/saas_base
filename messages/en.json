@@ -1,0 +1,103 @@
+{
+  "Layout": {
+    "title": {
+      "default": "MathDemos - Interactive K-12 Math Teaching Demos",
+      "template": "%s | MathDemos"
+    },
+    "description": "MathDemos provides lightweight interactive HTML5 teaching demos designed for K-12 math teachers, covering game theory, algebra, geometry, probability and more.",
+    "keywords": ["math", "teaching", "interactive demo", "K-12", "HTML5"],
+    "openGraph": {
+      "title": "MathDemos - Interactive K-12 Math Teaching Demos",
+      "description": "Lightweight interactive HTML5 teaching demos for K-12 math teachers."
+    }
+  },
+  "Header": {
+    "brand": "MathDemos",
+    "navHome": "Home",
+    "navDemos": "Demos"
+  },
+  "Footer": {
+    "description": "Interactive HTML5 teaching demos for K-12 math teachers.",
+    "headingLinks": "Links",
+    "headingAbout": "About",
+    "aboutText": "MathDemos is an open-source collection of teaching demo tools, designed to provide lightweight interactive simulations for math classrooms.",
+    "disclaimer": "Disclaimer: All demos on this website are for educational purposes only. Content is for reference and does not constitute professional advice.",
+    "copyright": "© {year} MathDemos. All rights reserved.",
+    "navHome": "Home",
+    "navDemos": "Demos"
+  },
+  "HomePage": {
+    "heroTitle": "Interactive K-12 Math Teaching Demos",
+    "heroDescription": "Lightweight, self-contained HTML5 interactive teaching tools that help math teachers turn abstract concepts into intuitive experiences.",
+    "allDemos": "All Demos"
+  },
+  "DemoShell": {
+    "breadcrumbHome": "Home",
+    "teacherNotes": "Teacher's Notes",
+    "controlPanel": "Control Panel",
+    "clickCount": "Click count: {count}",
+    "reset": "Reset",
+    "mathConcepts": "Math Concepts",
+    "mathConceptsDesc": "This demo helps students intuitively understand relevant mathematical concepts through interactive operation, allowing them to observe how parameter changes affect outcomes.",
+    "discussionQuestions": "Discussion Questions",
+    "q1": "What patterns did you observe?",
+    "q2": "How can you achieve better results by adjusting your strategy?",
+    "q3": "What real-life scenarios could this model apply to?"
+  },
+  "Demos": {
+    "tianji-horse-race": {
+      "title": "Tianji's Horse Race",
+      "description": "Arrange horses by drag-and-drop and explore strategic optimization in game theory.",
+      "subject": "Math · Game Theory"
+    },
+    "area-model": {
+      "title": "Area Model",
+      "description": "Visualize multiplication and factorization using grid blocks for intuitive understanding of algebraic concepts.",
+      "subject": "Math · Algebra"
+    },
+    "fraction-wall": {
+      "title": "Fraction Wall",
+      "description": "Compare fractions and visualize fraction addition and subtraction using colored blocks.",
+      "subject": "Math · Fractions"
+    },
+    "probability-spinner": {
+      "title": "Probability Spinner",
+      "description": "Spin the spinner to collect data and understand probability, frequency, and the law of large numbers.",
+      "subject": "Math · Probability"
+    },
+    "function-plotter": {
+      "title": "Function Plotter",
+      "description": "Input function expressions and watch graphs change in real-time to explore function transformations.",
+      "subject": "Math · Functions"
+    },
+    "geometry-simulator": {
+      "title": "Geometry Simulator",
+      "description": "Drag geometry vertices and dynamically observe changes in angles, area, and perimeter.",
+      "subject": "Math · Geometry"
+    }
+  },
+  "Auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "confirmPassword": "Confirm Password",
+    "loginTitle": "Welcome Back",
+    "loginDescription": "Enter your credentials to access your account",
+    "registerTitle": "Create Account",
+    "registerDescription": "Sign up for a new account to get started",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "loggingIn": "Logging in...",
+    "registering": "Registering...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "errorInvalidCredentials": "Invalid email or password",
+    "errorEmailRequired": "Email is required",
+    "errorPasswordRequired": "Password is required",
+    "errorPasswordsDontMatch": "Passwords do not match",
+    "errorUsernameRequired": "Username is required"
+  }
+}

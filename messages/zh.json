@@ -1,0 +1,103 @@
+{
+  "Layout": {
+    "title": {
+      "default": "MathDemos - K-12 交互式数学教学演示",
+      "template": "%s | MathDemos"
+    },
+    "description": "MathDemos 提供专为 K-12 数学教师设计的轻量级交互式 HTML5 教学演示，涵盖博弈论、代数、几何、概率等多个数学领域。",
+    "keywords": ["数学", "教学", "交互式演示", "K-12", "HTML5"],
+    "openGraph": {
+      "title": "MathDemos - K-12 交互式数学教学演示",
+      "description": "专为 K-12 数学教师设计的轻量级交互式 HTML5 教学演示。"
+    }
+  },
+  "Header": {
+    "brand": "MathDemos",
+    "navHome": "首页",
+    "navDemos": "演示列表"
+  },
+  "Footer": {
+    "description": "为 K-12 数学教师提供交互式 HTML5 教学演示。",
+    "headingLinks": "链接",
+    "headingAbout": "关于",
+    "aboutText": "MathDemos 是一个开源的教学演示工具集合，旨在为数学课堂提供轻量级的交互式模拟。",
+    "disclaimer": "免责声明：本网站上的所有演示仅供教学目的使用。内容仅供参考，不构成专业建议。",
+    "copyright": "© {year} MathDemos. All rights reserved.",
+    "navHome": "首页",
+    "navDemos": "演示列表"
+  },
+  "HomePage": {
+    "heroTitle": "K-12 交互式数学教学演示",
+    "heroDescription": "轻量级、自包含的 HTML5 交互式教学工具，帮助数学教师将抽象概念转化为直观体验。",
+    "allDemos": "所有演示"
+  },
+  "DemoShell": {
+    "breadcrumbHome": "首页",
+    "teacherNotes": "教师笔记",
+    "controlPanel": "控制面板",
+    "clickCount": "点击计数: {count}",
+    "reset": "重置",
+    "mathConcepts": "数学概念",
+    "mathConceptsDesc": "此演示旨在帮助学生直观理解相关数学概念。通过交互式操作，学生可以观察不同参数变化对结果的影响。",
+    "discussionQuestions": "讨论问题",
+    "q1": "你观察到了什么规律？",
+    "q2": "如何通过调整策略获得更好的结果？",
+    "q3": "这个模型可以应用到日常生活中有哪些场景？"
+  },
+  "Demos": {
+    "tianji-horse-race": {
+      "title": "田忌赛马",
+      "description": "通过拖拽赛马排兵布阵，探索博弈论中的策略优化问题。",
+      "subject": "数学 · 博弈论"
+    },
+    "area-model": {
+      "title": "面积模型",
+      "description": "使用网格分块可视化乘法与因式分解，直观理解代数概念。",
+      "subject": "数学 · 代数"
+    },
+    "fraction-wall": {
+      "title": "分数墙",
+      "description": "通过彩色方块比较分数大小，进行分数加减运算的可视化学习。",
+      "subject": "数学 · 分数"
+    },
+    "probability-spinner": {
+      "title": "概率转盘",
+      "description": "旋转转盘收集数据，理解概率、频率与大数定律。",
+      "subject": "数学 · 概率"
+    },
+    "function-plotter": {
+      "title": "函数绘图",
+      "description": "输入函数表达式，实时查看图像变化，探索函数变换规律。",
+      "subject": "数学 · 函数"
+    },
+    "geometry-simulator": {
+      "title": "几何模拟",
+      "description": "拖拽几何图形顶点，动态观察角度、面积和周长的变化。",
+      "subject": "数学 · 几何"
+    }
+  },
+  "Auth": {
+    "login": "登录",
+    "register": "注册",
+    "logout": "注销",
+    "email": "邮箱",
+    "password": "密码",
+    "username": "用户名",
+    "confirmPassword": "确认密码",
+    "loginTitle": "欢迎回来",
+    "loginDescription": "输入您的凭据以访问您的账户",
+    "registerTitle": "创建账户",
+    "registerDescription": "注册新账户以开始使用",
+    "loginButton": "登录",
+    "registerButton": "注册",
+    "loggingIn": "登录中...",
+    "registering": "注册中...",
+    "noAccount": "还没有账户？",
+    "hasAccount": "已有账户？",
+    "errorInvalidCredentials": "邮箱或密码无效",
+    "errorEmailRequired": "请输入邮箱",
+    "errorPasswordRequired": "请输入密码",
+    "errorPasswordsDontMatch": "两次密码不一致",
+    "errorUsernameRequired": "请输入用户名"
+  }
+}
